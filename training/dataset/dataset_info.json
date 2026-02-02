@@ -1,0 +1,28 @@
+{
+  "citation": "",
+  "description": "",
+  "features": {
+    "type": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "source_lang_code": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "target_lang_code": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "source_text": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "target_text": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}
